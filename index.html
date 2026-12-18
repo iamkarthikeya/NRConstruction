@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NR Construction – Homes, Plots and Construction</title>
+<meta name="claude:search" content="Website for NR Construction, a real estate and construction company. Visitors browse flats, villas and plots, read about house construction, architecture and after-sales support, and send an enquiry. Premium look in deep green and brass. Similar to a builder or property developer portfolio site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1EFEA;--surface:#FFFFFF;--ink:#16211F;--muted:#59645F;--deep:#0F2A26;--deep-ink:#EDEBE4;--brass:#9A7A43;--line:#D8D4C9;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1917;--surface:#142522;--ink:#ECEAE3;--muted:#A3AEA9;--deep:#081412;--brass:#C4A265;--line:#263733;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1917;--surface:#142522;--ink:#ECEAE3;--muted:#A3AEA9;--deep:#081412;--brass:#C4A265;--line:#263733;color-scheme:dark}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);max-width:18ch}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.lead{color:var(--muted);max-width:56ch;margin-top:18px}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:1.5rem;font-weight:600}
+.logo-mark{width:40px;height:40px;border:1.5px solid var(--brass);display:grid;place-items:center;font-size:1rem;color:var(--brass)}
+.logo img{height:40px;display:none}
+nav{display:flex;gap:28px;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--brass);color:#fff;padding:13px 26px;text-decoration:none;font-weight:600;border:0;font:600 1rem var(--sans);cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:none;border:1px solid currentColor;color:inherit}
+@media(max-width:820px){nav{display:none}}
+/* hero */
+.hero{background:var(--deep);color:var(--deep-ink);padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;min-height:min(680px,86vh);padding-top:64px;padding-bottom:64px}
+.hero h1{font-size:clamp(2.8rem,6.5vw,5.2rem);letter-spacing:-.01em}
+.hero p{margin-top:24px;max-width:46ch;color:#C5CCC6;font-size:1.1rem}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero svg{width:100%;height:auto;max-height:480px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.draw path,.draw line,.draw rect,.draw polyline{fill:none;stroke:#C4A265;stroke-width:1.5;stroke-dasharray:1200;stroke-dashoffset:1200;animation:d 3.2s ease forwards}
+@keyframes d{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.draw *{animation:none!important;stroke-dashoffset:0!important}html{scroll-behavior:auto}}
+/* services */
+.svc{margin-top:48px;border-top:1px solid var(--line)}
+.svc details{border-bottom:1px solid var(--line)}
+.svc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 0;font:600 clamp(1.5rem,3vw,2.1rem)/1.15 var(--serif)}
+.svc summary::-webkit-details-marker{display:none}
+.svc summary::after{content:"+";color:var(--brass);font-size:1.8rem;transition:transform .25s}
+.svc details[open] summary::after{transform:rotate(45deg)}
+.svc .body{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;padding:0 0 30px;color:var(--muted)}
+.svc .body p{max-width:none;grid-column:1/-1;color:var(--ink)}
+.svc li{margin-bottom:6px}.svc ul{margin:0;padding-left:20px}
+@media(max-width:700px){.svc .body{grid-template-columns:1fr}}
+/* properties */
+.props{background:var(--surface)}
+.tabs{display:flex;gap:8px;margin:36px 0 28px;flex-wrap:wrap}
+.tab{background:none;border:1px solid var(--line);color:var(--ink);padding:10px 20px;font:500 .95rem var(--sans);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--deep);color:var(--deep-ink);border-color:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.card{border:1px solid var(--line);background:var(--bg)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,#1B3C36,#0F2A26);display:grid;place-items:center;color:#C4A265;font-size:.9rem}
+.card .in{padding:20px}
+.card h3{font-size:1.5rem}
+.card .meta{color:var(--muted);font-size:.92rem;margin-top:6px}
+.card .price{margin-top:14px;font-weight:600;color:var(--brass)}
+.card[hidden]{display:none}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:48px;border-top:2px solid var(--brass)}
+.steps div{padding:24px 20px 0 0}
+.steps h3{font-size:1.4rem;margin-bottom:8px}
+.steps p{color:var(--muted);font-size:.95rem}
+@media(max-width:900px){.steps{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--brass)}.steps div{padding:0 0 24px 20px}}
+/* about */
+.about{background:var(--deep);color:var(--deep-ink)}
+.about .cols{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.about p{color:#C5CCC6;margin-top:18px}
+.vals{display:grid;gap:22px}
+.vals div{border-left:2px solid var(--brass);padding-left:20px}
+.vals h3{font-size:1.5rem}.vals p{margin-top:4px;font-size:.98rem}
+@media(max-width:820px){.about .cols{grid-template-columns:1fr;gap:40px}}
+/* contact */
+.contact .cols{display:grid;grid-template-columns:1fr 1.2fr;gap:64px}
+@media(max-width:820px){.contact .cols{grid-template-columns:1fr;gap:40px}}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:.92rem;font-weight:500}
+input,select,textarea{font:inherit;padding:13px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.ok{padding:18px;border:1px solid var(--brass);color:var(--ink)}
+.info{margin-top:28px;display:grid;gap:10px;color:var(--muted)}
+footer{background:var(--deep);color:#A9B3AD;padding:36px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="#top" id="logo"><span class="logo-mark">NR</span><img alt="" id="logoimg"><span id="brand">NR Construction</span></a>
+  <nav><a href="#services">Services</a><a href="#properties">Properties</a><a href="#process">How we build</a><a href="#about">About</a></nav>
+  <a class="btn" href="#contact">Send an enquiry</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Find the land. Plan the home. We build it.</h1>
+    <p>NR Construction helps you buy, sell and build residential property, from the first site visit to handover and the years after.</p>
+    <div class="acts"><a class="btn" href="#properties">View properties</a><a class="btn ghost" href="#contact">Talk to us</a></div>
+  </div>
+  <svg class="draw" viewBox="0 0 500 400" role="img" aria-label="Line drawing of a modern two-storey house elevation">
+    <line x1="20" y1="340" x2="480" y2="340"/>
+    <rect x="70" y="210" width="210" height="130"/>
+    <rect x="170" y="110" width="250" height="100"/>
+    <rect x="280" y="210" width="140" height="130"/>
+    <polyline points="50,110 170,110"/><polyline points="170,100 420,100 440,110 170,110"/>
+    <rect x="95" y="235" width="60" height="50"/><rect x="185" y="235" width="60" height="50"/>
+    <rect x="310" y="235" width="80" height="105"/>
+    <rect x="200" y="132" width="70" height="55"/><rect x="305" y="132" width="90" height="55"/>
+    <line x1="70" y1="305" x2="280" y2="305"/>
+    <path d="M440 340 V280 M425 300 L440 280 L455 300"/>
+  </svg>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <h2>Five services under one roof</h2>
+  <p class="lead">Whether you are buying a flat, selling a plot or building on your own land, one team handles it and stays in touch afterwards.</p>
+  <div class="svc">
+    <details open><summary>Real estate marketing</summary><div class="body">
+      <p>We market homes and land so the right buyers find the right property, and help you choose within your budget.</p>
+      <ul><li>Flats and apartments</li><li>Independent houses and villas</li><li>Open plots and vacant land</li></ul>
+      <ul><li>Connecting buyers and sellers</li><li>Matching properties to budget and needs</li><li>Guidance from shortlist to purchase</li></ul></div></details>
+    <details><summary>Property buying and selling</summary><div class="body">
+      <p>We support you through every step of a residential transaction, with clear details at each stage.</p>
+      <ul><li>Help buying and selling homes</li><li>Marketing of available properties</li></ul>
+      <ul><li>Photographs, location and pricing</li><li>Support through the transaction</li></ul></div></details>
+    <details><summary>Complete house construction</summary><div class="body">
+      <p>Own a plot? We build the home you have in mind, within your budget, and hand over the keys.</p>
+      <ul><li>Understanding your needs and expectations</li><li>Planning around your preferences and budget</li></ul>
+      <ul><li>Coordinating design and construction</li><li>Managing work through to handover</li></ul></div></details>
+    <details><summary>Architecture and planning</summary><div class="body">
+      <p>Designs drawn around how your family lives, not a stock plan.</p>
+      <ul><li>Customised architectural designs</li><li>Residential floor plans</li><li>Layouts and space planning</li></ul>
+      <ul><li>Planning from your ideas and lifestyle</li><li>Design advice and construction consultation</li></ul></div></details>
+    <details><summary>After-sales support</summary><div class="body">
+      <p>Our relationship does not end at handover. Call us when you need us.</p>
+      <ul><li>Long-term customer relationships</li><li>Help after the sale is complete</li></ul>
+      <ul><li>Concerns heard and addressed</li><li>Open, honest communication</li></ul></div></details>
+  </div>
+</div></section>
+
+<section id="properties" class="props"><div class="wrap">
+  <h2>Properties available now</h2>
+  <p class="lead">Sample listings are shown below. Replace them with real properties, photographs and prices in the list at the top of the page script.</p>
+  <div class="tabs" id="tabs">
+    <button class="tab" aria-pressed="true" data-f="all">All</button>
+    <button class="tab" aria-pressed="false" data-f="Flat">Flats</button>
+    <button class="tab" aria-pressed="false" data-f="Villa">Villas and houses</button>
+    <button class="tab" aria-pressed="false" data-f="Plot">Plots</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2>How a home gets built with us</h2>
+  <div class="steps">
+    <div><h3>Listen</h3><p>We learn your needs, budget and timeline.</p></div>
+    <div><h3>Plan</h3><p>Floor plans and layouts drawn for your family.</p></div>
+    <div><h3>Agree</h3><p>Scope and costs are written down and shared.</p></div>
+    <div><h3>Build</h3><p>We manage construction and keep you updated.</p></div>
+    <div><h3>Hand over</h3><p>You get the keys, and our support continues.</p></div>
+  </div>
+</div></section>
+
+<section id="about" class="about"><div class="wrap cols">
+  <div>
+    <h2>A builder you can reach after the sale</h2>
+    <p>[Company history placeholder] NR Construction was founded to give families a dependable partner for property and building. Add your founding year, founders and milestones here.</p>
+    <p>[Placeholder] Add numbers such as homes delivered, plots sold and years in business once confirmed.</p>
+  </div>
+  <div class="vals">
+    <div><h3>Transparency</h3><p>Prices, plans and progress shared plainly.</p></div>
+    <div><h3>Tailored work</h3><p>Every design and plan starts from your requirements.</p></div>
+    <div><h3>Lasting support</h3><p>We answer your calls long after handover.</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap cols">
+  <div>
+    <h2>Tell us what you are looking for</h2>
+    <p class="lead">Share a few details and we will call you back.</p>
+    <div class="info"><span id="phone">Phone: +91 00000 00000</span><span id="email">Email: info@nrconstruction.example</span><span id="addr">Office: Hyderabad, Telangana (address to be added)</span></div>
+  </div>
+  <form id="form" novalidate>
+    <div class="row"><label>Name<input name="n" required autocomplete="name"></label><label>Phone<input name="p" type="tel" required autocomplete="tel"></label></div>
+    <label>I am interested in
+      <select name="s"><option>Buying a flat or villa</option><option>Buying a plot</option><option>Selling a property</option><option>Building a house</option><option>Architecture and planning</option><option>After-sales support</option></select></label>
+    <label>Message<textarea name="m" rows="4"></textarea></label>
+    <button class="btn" type="submit">Send enquiry</button>
+    <div class="ok" id="ok" role="status" hidden>Thank you. Your enquiry is noted and we will call you soon.</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span id="foot">© 2026 NR Construction</span><span>Real estate · Construction · Architecture</span></div></footer>
+
+<script>
+// ---- EDIT HERE: company details, logo and listings ----
+var SITE={name:"NR Construction",logo:"" /* e.g. a data: URI or image path */,phone:"+91 00000 00000",email:"info@nrconstruction.example"};
+var PROPS=[
+ {type:"Flat",title:"Garden View Apartments",loc:"Location to be added",meta:"2 and 3 BHK",price:"Price on request"},
+ {type:"Villa",title:"Courtyard Villa",loc:"Location to be added",meta:"4 BHK independent villa",price:"Price on request"},
+ {type:"Plot",title:"Open Plots, Phase 1",loc:"Location to be added",meta:"Plots from 200 sq. yd.",price:"Price on request"},
+ {type:"Villa",title:"Family Residence",loc:"Location to be added",meta:"3 BHK independent house",price:"Price on request"},
+ {type:"Flat",title:"Skyline Residency",loc:"Location to be added",meta:"2 BHK",price:"Price on request"},
+ {type:"Plot",title:"Corner Plot, East Facing",loc:"Location to be added",meta:"Residential plot",price:"Price on request"}
+];
+// -------------------------------------------------------
+(function(){
+ try{
+  document.getElementById("brand").textContent=SITE.name;
+  if(SITE.logo){var i=document.getElementById("logoimg");i.src=SITE.logo;i.alt=SITE.name;i.style.display="block";document.querySelector(".logo-mark").style.display="none"}
+  document.getElementById("phone").textContent="Phone: "+SITE.phone;
+  document.getElementById("email").textContent="Email: "+SITE.email;
+ }catch(e){}
+ var g=document.getElementById("grid");
+ PROPS.forEach(function(p){
+  var c=document.createElement("article");c.className="card";c.dataset.t=p.type;
+  c.innerHTML='<div class="ph">Photo placeholder</div><div class="in"><h3></h3><div class="meta"></div><div class="price"></div></div>';
+  c.querySelector("h3").textContent=p.title;
+  c.querySelector(".meta").textContent=p.meta+" – "+p.loc;
+  c.querySelector(".price").textContent=p.price;
+  g.appendChild(c);
+ });
+ document.getElementById("tabs").addEventListener("click",function(e){
+  var b=e.target.closest(".tab");if(!b)return;
+  document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-pressed",t===b)});
+  var f=b.dataset.f;
+  g.querySelectorAll(".card").forEach(function(c){c.hidden=!(f==="all"||c.dataset.t===f)});
+ });
+ document.getElementById("form").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=e.target;
+  if(!f.n.value.trim()||!f.p.value.trim()){document.getElementById("ok").hidden=false;document.getElementById("ok").textContent="Enter your name and phone number so we can call you back.";return}
+  // Connect to your email or CRM service here before launch.
+  document.getElementById("ok").hidden=false;
+  document.getElementById("ok").textContent="Thank you. Your enquiry is noted and we will call you soon.";
+  f.reset();
+ });
+})();
+</script>
+</body>
+</html>
